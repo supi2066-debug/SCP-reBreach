@@ -1,0 +1,13 @@
+{
+  "itemGroup.scp": "Example Mod Tab",
+  "block.scp.example_block": "Example Block",
+  "item.scp.example_item": "Example Item",
+
+  "scp.configuration.title": "SCP Configs",
+  "scp.configuration.section.scp.common.toml": "SCP Configs",
+  "scp.configuration.section.scp.common.toml.title": "SCP Configs",
+  "scp.configuration.items": "Item List",
+  "scp.configuration.logDirtBlock": "Log Dirt Block",
+  "scp.configuration.magicNumberIntroduction": "Magic Number Text",
+  "scp.configuration.magicNumber": "Magic Number"
+}
